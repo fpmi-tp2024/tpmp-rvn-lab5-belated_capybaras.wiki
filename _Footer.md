@@ -6,16 +6,16 @@
 
 ## Содержание
 
-1. **[Описание проекта](./ProjectDescription.md)**: Подробное описание проекта, его целей и задач.
-2. **[Структура базы данных](./DatabaseStructure.md)**: Описание таблиц базы данных и их ограничений целостности данных.
-3. **[Операторы SQL](./SQLOperators.md)**: Примеры использования операторов SELECT, INSERT, UPDATE, DELETE для работы с данными проекта.
-4. **[Функциональные возможности](./Functionality.md)**: Описание реализованных функций проекта, включая запрет на ввод некорректных данных и распределение призового фонда.
-5. **[Руководство пользователя](./UserGuide.md)**: Инструкции по использованию интерфейса проекта и доступным операциям.
-6. **[Руководство разработчика](./DeveloperGuide.md)**: Руководство для разработчиков, включая информацию о структуре проекта и инструкции по обновлению базы данных.
-7. **[Часто задаваемые вопросы (FAQ)](./FAQ.md)**: Ответы на часто задаваемые вопросы пользователей о работе с проектом.
-
 ## Что реализует проект
 
 - Автоматизированное управление информацией о лошадях, жокеях и проведенных забегах на ипподроме.
 - Возможность выполнения операций SELECT, INSERT, UPDATE, DELETE для работы с данными в базе данных.
 - Реализация функций, предотвращающих ввод некорректных данных и распределение призового фонда по победителям забегов.
+
+Предлагаем посмотреть остальные GitHubPages:
+ 1. [MainPage](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-belated_capybaras/wiki/MainPage)
+ 2. [Functional requirements](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-belated_capybaras/wiki/Functional-requirements)
+ 3. [Glossary](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-belated_capybaras/wiki/Glossary)
+ 4. [Presentation](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-belated_capybaras/wiki/Presentation)
+ 5. [Project Specification](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-belated_capybaras/wiki/Project-Specification)
+ 
