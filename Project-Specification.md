@@ -12,4 +12,4 @@
 
 # [Ссылка на MakeFile](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-belated_capybaras/blob/DanikBranchDev/Makefile)
 
-#[Ссылка на github/workflows](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-belated_capybaras/tree/DanikBranchDev/.github/workflows)
+# [Ссылка на github/workflows](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-belated_capybaras/tree/DanikBranchDev/.github/workflows)
